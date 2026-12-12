@@ -1,0 +1,16 @@
+{
+  "steamId": "1790390969",
+  "title": "LumpyMap_Rings",
+  "author": "LumpyGG",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1790390969",
+  "size": 1651591,
+  "files": [
+    {
+      "name": "rings.udk",
+      "size": 1651591,
+      "sha256": "939b47fc609bf55f691956042dddb1d81a9d15bb433f30facd9e5ebb74c54968",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1790390969/rings.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

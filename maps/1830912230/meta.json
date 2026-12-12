@@ -1,0 +1,16 @@
+{
+  "steamId": "1830912230",
+  "title": "Pillar Jungle",
+  "author": "Bloappp",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1830912230",
+  "size": 174645317,
+  "files": [
+    {
+      "name": "Map_1.udk",
+      "size": 174645317,
+      "sha256": "0a7ea5e430212fab9980a41c0b286ca6fddc18f23ae1a1c7e13d14e11a5f378c",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1830912230_Map_1.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

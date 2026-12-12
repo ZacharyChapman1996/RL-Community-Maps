@@ -1,0 +1,16 @@
+{
+  "steamId": "1800619447",
+  "title": "Lethamyr's Call of Duty Shipment Remake",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1800619447",
+  "size": 203963515,
+  "files": [
+    {
+      "name": "Shipment.udk",
+      "size": 203963515,
+      "sha256": "1651e64f72bbe03a7db1bab740bcec90743206cf1f134203076146de76236e4c",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1800619447_Shipment.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

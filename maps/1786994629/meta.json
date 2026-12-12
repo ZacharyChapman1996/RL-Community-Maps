@@ -1,0 +1,16 @@
+{
+  "steamId": "1786994629",
+  "title": "Chaos Wizard's Street Hoops",
+  "author": "L",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1786994629",
+  "size": 60237511,
+  "files": [
+    {
+      "name": "StreetHoops2.udk",
+      "size": 60237511,
+      "sha256": "5c6bae2cd7f79189e647bf8658387b7efbe0b99bdf965a5e0c792c38e1938b5b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1786994629/StreetHoops2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

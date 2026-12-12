@@ -1,0 +1,16 @@
+{
+  "steamId": "1816559771",
+  "title": "Slalom-Training",
+  "author": "Dreale",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1816559771",
+  "size": 20005391,
+  "files": [
+    {
+      "name": "Slaloms_Lobby.udk",
+      "size": 20005391,
+      "sha256": "8c4fdebc4e44e7264aca54f021463d081c86390ecb3668ac9108b81b14ef4eee",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1816559771/Slaloms_Lobby.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

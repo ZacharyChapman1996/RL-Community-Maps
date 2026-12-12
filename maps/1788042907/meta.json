@@ -1,0 +1,16 @@
+{
+  "steamId": "1788042907",
+  "title": "LumpyMap_Parkour",
+  "author": "LumpyGG",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1788042907",
+  "size": 1255432,
+  "files": [
+    {
+      "name": "parkour.udk",
+      "size": 1255432,
+      "sha256": "714e6c3832fb0060eccb48c2a9060d44103e5553b26710ad7683ebf0ca2467d4",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1788042907/parkour.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

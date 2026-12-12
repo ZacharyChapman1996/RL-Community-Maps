@@ -1,0 +1,16 @@
+{
+  "steamId": "1687335126",
+  "title": "Cool Club (Actually Works)",
+  "author": "Big namer",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1687335126",
+  "size": 1109334,
+  "files": [
+    {
+      "name": "club.udk",
+      "size": 1109334,
+      "sha256": "e53cd28fe10815acabc87252cc692a0e2072ef295d3dd794eed2c47f2aa9d2a3",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1687335126/club.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "steamId": "1698373219",
+  "title": "Brians world",
+  "author": "Ambidizabo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1698373219",
+  "size": 188554694,
+  "files": [
+    {
+      "name": "DM-Deck.udk",
+      "size": 60493871,
+      "sha256": "ddc9e400e263440b26452ca63f6c7b7f563bebc7d9bc7439f86459d538be8081",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1698373219/DM-Deck.udk",
+      "hostedIn": "repo"
+    },
+    {
+      "name": "EnvyEntry.udk",
+      "size": 609025,
+      "sha256": "45e1991e450ce00c71c584d4dbd27db88da08b575e36580643b6fd5227e2ef6b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1698373219/EnvyEntry.udk",
+      "hostedIn": "repo"
+    },
+    {
+      "name": "UDKFrontEndMap.udk",
+      "size": 298600,
+      "sha256": "b07b0f17df6ceb68ecc9663cc73739ab2b7b383b5f621cd5081fa4f50b0b03fe",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1698373219/UDKFrontEndMap.udk",
+      "hostedIn": "repo"
+    },
+    {
+      "name": "VCTF-Necropolis.udk",
+      "size": 127153198,
+      "sha256": "07aeed97dec67787ef801375b009b2a851366192f0fb4665409372ffc47bd579",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1698373219_VCTF-Necropolis.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

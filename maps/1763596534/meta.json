@@ -1,0 +1,16 @@
+{
+  "steamId": "1763596534",
+  "title": "Speed Jump: Trials 4",
+  "author": "dmc",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1763596534",
+  "size": 62298990,
+  "files": [
+    {
+      "name": "t4.udk",
+      "size": 62298990,
+      "sha256": "bb695ad6bab498dd65b6bd5882505d6a66fc1bce00587a68291526156bc5c208",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1763596534/t4.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

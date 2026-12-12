@@ -1,0 +1,16 @@
+{
+  "steamId": "1827631206",
+  "title": "Hornets Nest - By dmc",
+  "author": "dmc",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1827631206",
+  "size": 147533530,
+  "files": [
+    {
+      "name": "h.udk",
+      "size": 147533530,
+      "sha256": "94b39d8ba0faabff4b8c25888b60ba347acc02c6d55637e83201bcbe0da04ec7",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1827631206_h.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

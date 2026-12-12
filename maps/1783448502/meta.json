@@ -1,0 +1,16 @@
+{
+  "steamId": "1783448502",
+  "title": "LumpyMap_QuickSand_Timed",
+  "author": "LumpyGG",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1783448502",
+  "size": 2488158,
+  "files": [
+    {
+      "name": "amap1.udk",
+      "size": 2488158,
+      "sha256": "884e7c612611cd651f19fbea7c8cc5169ec09500ff2957512a7d0853f20b86cd",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1783448502/amap1.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

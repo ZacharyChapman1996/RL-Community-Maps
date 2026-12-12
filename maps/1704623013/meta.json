@@ -1,0 +1,16 @@
+{
+  "steamId": "1704623013",
+  "title": "Half Gravity",
+  "author": "Pando",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1704623013",
+  "size": 16163668,
+  "files": [
+    {
+      "name": "half_gravity.udk",
+      "size": 16163668,
+      "sha256": "f572f057883a66bf8033c58cdbcbcac4f88620102774b4e9c07725264ecab21b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1704623013/half_gravity.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

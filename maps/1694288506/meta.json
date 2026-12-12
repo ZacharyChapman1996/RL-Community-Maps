@@ -1,0 +1,16 @@
+{
+  "steamId": "1694288506",
+  "title": "Dribble 2 Overhaul",
+  "author": "0xDigby",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1694288506",
+  "size": 81341756,
+  "files": [
+    {
+      "name": "DribbleChallenge2Overhaul.udk",
+      "size": 81341756,
+      "sha256": "84a4308567f240a0790fc9d822caf9274a587a4120526c2fab26b97de8eafb83",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1694288506/DribbleChallenge2Overhaul.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

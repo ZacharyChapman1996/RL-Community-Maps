@@ -1,0 +1,16 @@
+{
+  "steamId": "1828413430",
+  "title": "Lethamyr's Portal in Rocket League!",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1828413430",
+  "size": 80774247,
+  "files": [
+    {
+      "name": "Portal1.udk",
+      "size": 80774247,
+      "sha256": "5fec553ac917da204e42a2b06ba8b2a31f76616e105c66b9727af00073a3405c",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1828413430/Portal1.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

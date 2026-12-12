@@ -1,0 +1,16 @@
+{
+  "steamId": "1681397558",
+  "title": "Water Polo v2",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1681397558",
+  "size": 41198469,
+  "files": [
+    {
+      "name": "LethWaterPolo.udk",
+      "size": 41198469,
+      "sha256": "e7dbc35e8e47dd412a0dcbb19b0dbd06a2acd21acd56ec95157014d6c637cb73",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1681397558/LethWaterPolo.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

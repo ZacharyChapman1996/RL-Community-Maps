@@ -1,0 +1,16 @@
+{
+  "steamId": "1693339890",
+  "title": "Skeeball",
+  "author": "WavysWaysToTheTop",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1693339890",
+  "size": 20834201,
+  "files": [
+    {
+      "name": "skee_ball_oxide.udk",
+      "size": 20834201,
+      "sha256": "c75e5a74682e7fd0dcacd1de67da11189990f31b587dd1eee163a93ad22ffe92",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1693339890/skee_ball_oxide.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1686460827",
+  "title": "Lethamyr's Battlegrounds v2",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1686460827",
+  "size": 63883952,
+  "files": [
+    {
+      "name": "Battlegrounds2.udk",
+      "size": 63883952,
+      "sha256": "3c5f7eaf41c0ef546ff3d88c5a0b532f0e1e993a79efe2c957789e0882dfbc90",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1686460827/Battlegrounds2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}
