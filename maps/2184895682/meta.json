@@ -1,0 +1,16 @@
+{
+  "steamId": "2184895682",
+  "title": "Newk's Breakout! [Brick Breaker!]",
+  "author": "Jonx",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2184895682",
+  "size": 175168081,
+  "files": [
+    {
+      "name": "Breakout.udk",
+      "size": 175168081,
+      "sha256": "083c0f432f882a8b7fc01ca6d1061c0909b68fb2dd9cb744364769625f7df661",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2184895682_Breakout.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

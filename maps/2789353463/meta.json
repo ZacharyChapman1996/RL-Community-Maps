@@ -1,0 +1,16 @@
+{
+  "steamId": "2789353463",
+  "title": "Dacia Spring Electric Challenge",
+  "author": "gidek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2789353463",
+  "size": 371102310,
+  "files": [
+    {
+      "name": "DaciaSpringElectricChallenge.udk",
+      "size": 371102310,
+      "sha256": "8f7acee50ef554393c025dde9476fb826be9cac5ae6afd0e572d1fffdcffff93",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2789353463_DaciaSpringElectricChallenge.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

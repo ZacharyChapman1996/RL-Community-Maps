@@ -1,0 +1,16 @@
+{
+  "steamId": "3646405720",
+  "title": "Impossible Sideways Dribble Challenge",
+  "author": "Spinning Minivan",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3646405720",
+  "size": 10607106,
+  "files": [
+    {
+      "name": "ImpossibleDribble.udk",
+      "size": 10607106,
+      "sha256": "8d6a050049cbcf53bc13138913180ad0ee0a6460043b23bf4fccc8c7ef7798a3",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/3646405720/ImpossibleDribble.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

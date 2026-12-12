@@ -1,0 +1,16 @@
+{
+  "steamId": "2348278106",
+  "title": "Ice Ice Outpost - MKRL",
+  "author": "thanrek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2348278106",
+  "size": 214862899,
+  "files": [
+    {
+      "name": "ice.udk",
+      "size": 214862899,
+      "sha256": "d4796663d26fedbc7ce788ba2c53772a71dbf257cb4c69f4a2b114a309b146ed",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2348278106_ice.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

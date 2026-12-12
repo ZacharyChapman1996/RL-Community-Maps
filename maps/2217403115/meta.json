@@ -1,0 +1,16 @@
+{
+  "steamId": "2217403115",
+  "title": "Lethamyr's Bubble Sumo",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2217403115",
+  "size": 131926407,
+  "files": [
+    {
+      "name": "LethBubble.udk",
+      "size": 131926407,
+      "sha256": "9298225972750a93f02f800dd42029528e7121a58aa62513e07cf3684c514eeb",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2217403115_LethBubble.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

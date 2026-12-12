@@ -1,0 +1,16 @@
+{
+  "steamId": "2228933932",
+  "title": "Lethamyr's Half-Size Standard Map",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2228933932",
+  "size": 101943412,
+  "files": [
+    {
+      "name": "LethHalfSize.udk",
+      "size": 101943412,
+      "sha256": "0fd6a630af27a9934dd3176264f23ee9acb6ba69c4fb3d7dfefacfcda29021b7",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2228933932_LethHalfSize.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

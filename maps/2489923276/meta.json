@@ -1,0 +1,16 @@
+{
+  "steamId": "2489923276",
+  "title": "Eversax's Dribble Challenge - made by gidek",
+  "author": "gidek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2489923276",
+  "size": 86144818,
+  "files": [
+    {
+      "name": "EversaxDribbleChallenge.udk",
+      "size": 86144818,
+      "sha256": "4eef5d88cc10b057d70a51457bcf3bf2fd8a74ded02a1af6a93a6d5750315c16",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2489923276/EversaxDribbleChallenge.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

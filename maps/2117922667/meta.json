@@ -1,0 +1,16 @@
+{
+  "steamId": "2117922667",
+  "title": "Parck Bekckwith - Portal Edition version Beta 1.1",
+  "author": "PetiPadawone",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2117922667",
+  "size": 105395228,
+  "files": [
+    {
+      "name": "test_matchmaking.udk",
+      "size": 105395228,
+      "sha256": "238eb1e680e2074aa37d2a83e3a06a518ab0198b28cd79f0fabd6a87f19c6977",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2117922667_test_matchmaking.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

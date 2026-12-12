@@ -1,0 +1,16 @@
+{
+  "steamId": "2204917070",
+  "title": "Hexagon",
+  "author": "tjbrother",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2204917070",
+  "size": 21172209,
+  "files": [
+    {
+      "name": "TJBrotherHexagon.udk",
+      "size": 21172209,
+      "sha256": "334d0e1903f6956bcfc37e9dd73409c202bc3183e8cf416af5388e58a58f5398",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2204917070/TJBrotherHexagon.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

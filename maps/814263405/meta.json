@@ -1,0 +1,16 @@
+{
+  "steamId": "814263405",
+  "title": "The Wall",
+  "author": "French Fries",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=814263405",
+  "size": 72631091,
+  "files": [
+    {
+      "name": "ObstacleCourse2.udk",
+      "size": 72631091,
+      "sha256": "5d044643394abaa10ed3caf9d7e295da98470e4c517a324189f9ebd86c3f3e29",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/814263405/ObstacleCourse2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

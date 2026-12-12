@@ -1,0 +1,16 @@
+{
+  "steamId": "2244471578",
+  "title": "Rocket League Kickball!",
+  "author": "Simple Shark",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2244471578",
+  "size": 142755771,
+  "files": [
+    {
+      "name": "Kickball_V2.udk",
+      "size": 142755771,
+      "sha256": "9d07f151063b17ce8e2c51cce4606239c3e3878515f7aee43013ba30a56e0271",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2244471578_Kickball_V2.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

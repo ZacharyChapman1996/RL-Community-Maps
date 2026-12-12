@@ -1,0 +1,16 @@
+{
+  "steamId": "2237089354",
+  "title": "Garage Freeplay",
+  "author": "thanrek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2237089354",
+  "size": 42212,
+  "files": [
+    {
+      "name": "garage.udk",
+      "size": 42212,
+      "sha256": "5d40cf91f98bef702554609fbc1ea61eb9cccf41fa2abeb59016c8c709952653",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2237089354/garage.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

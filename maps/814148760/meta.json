@@ -1,0 +1,16 @@
+{
+  "steamId": "814148760",
+  "title": "Castle",
+  "author": "thanrek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=814148760",
+  "size": 7685735,
+  "files": [
+    {
+      "name": "castle.udk",
+      "size": 7685735,
+      "sha256": "a2e45cd6e37a7aee12538133b085c4ded5b29968343e60e7bc4e8f42274a0833",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/814148760/castle.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

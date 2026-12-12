@@ -1,0 +1,16 @@
+{
+  "steamId": "2365220325",
+  "title": "Salty Shore (night) - Beach Volley",
+  "author": "MrPhil",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2365220325",
+  "size": 96478999,
+  "files": [
+    {
+      "name": "BeachVolleyNight.udk",
+      "size": 96478999,
+      "sha256": "aac76be0fa491eb61f713d2f65dc4a5c534e70f56f80d086db005f2878923da1",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2365220325_BeachVolleyNight.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

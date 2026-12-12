@@ -1,0 +1,16 @@
+{
+  "steamId": "3005511066",
+  "title": "The Immortals Progressive Tower",
+  "author": "Simple Shark",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3005511066",
+  "size": 247218003,
+  "files": [
+    {
+      "name": "ImmortalsProgressiveTower.udk",
+      "size": 247218003,
+      "sha256": "8ea78889863ebea3b000f77ab11a4fd804784b14975d8f2c5efbc2104b13cfa3",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/3005511066_ImmortalsProgressiveTower.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

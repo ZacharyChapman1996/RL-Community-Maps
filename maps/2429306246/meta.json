@@ -1,0 +1,16 @@
+{
+  "steamId": "2429306246",
+  "title": "AngryBalls",
+  "author": "FroYo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2429306246",
+  "size": 162889430,
+  "files": [
+    {
+      "name": "angryballs.udk",
+      "size": 162889430,
+      "sha256": "c18d7c3dc65f7a82ace3f044b36b7dbbc2b795a46b60839e9b32931fcf3d763a",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2429306246_angryballs.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

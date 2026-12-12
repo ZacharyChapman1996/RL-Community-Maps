@@ -1,0 +1,16 @@
+{
+  "steamId": "814219666",
+  "title": "RL Trainer Map (NEW UPDATE!)",
+  "author": "Jeremy",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=814219666",
+  "size": 8239366,
+  "files": [
+    {
+      "name": "RLTrainerMap.udk",
+      "size": 8239366,
+      "sha256": "a7615d866da1b8044f87934051c97b6d89d9ad19d85dc65f835ad5887a2be840",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/814219666/RLTrainerMap.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

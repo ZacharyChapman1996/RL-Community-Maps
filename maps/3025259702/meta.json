@@ -1,0 +1,16 @@
+{
+  "steamId": "3025259702",
+  "title": "$10,000 map",
+  "author": "Evan",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3025259702",
+  "size": 3753373,
+  "files": [
+    {
+      "name": "10kmap.udk",
+      "size": 3753373,
+      "sha256": "ea09000f758a11b33b4537f0685b55859a002835f7895f6fc47113526f17b701",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/3025259702/10kmap.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

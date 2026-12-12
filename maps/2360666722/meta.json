@@ -1,0 +1,16 @@
+{
+  "steamId": "2360666722",
+  "title": "Lethamyr's EgyptianTomb",
+  "author": "Apofoo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2360666722",
+  "size": 273765991,
+  "files": [
+    {
+      "name": "LethParkourEgypt.udk",
+      "size": 273765991,
+      "sha256": "60f0b4e52079b3b7139ed1d4485cbcb44aa4b66987ef96156eb27850a3bc2ab8",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2360666722_LethParkourEgypt.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

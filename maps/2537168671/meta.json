@@ -1,0 +1,16 @@
+{
+  "steamId": "2537168671",
+  "title": "Aerial Station",
+  "author": "thanrek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2537168671",
+  "size": 142370117,
+  "files": [
+    {
+      "name": "Aerial_Station.udk",
+      "size": 142370117,
+      "sha256": "56eff05b2b16c87225b71d4b9a16fb163bfa8df072a9eec4c8762f236a774103",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2537168671_Aerial_Station.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

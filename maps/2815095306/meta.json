@@ -1,0 +1,16 @@
+{
+  "steamId": "2815095306",
+  "title": "Lethamyr's Medieval Rings",
+  "author": "Sinneqs",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2815095306",
+  "size": 673642239,
+  "files": [
+    {
+      "name": "LethMedievalRings.udk",
+      "size": 673642239,
+      "sha256": "73dd80d354fd1092ecb0afffa66bf2fad82b7ba46993da8fdfa7240da13d75aa",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2815095306_LethMedievalRings.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2217837226",
+  "title": "Narrow heatseeker - Beckwith park",
+  "author": "MrPhil",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2217837226",
+  "size": 6428093,
+  "files": [
+    {
+      "name": "Narrow.udk",
+      "size": 6428093,
+      "sha256": "a3e70d92792a9d7e44c05335625b61ec3607e71278b883e58bb9c231bce2d810",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2217837226/Narrow.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2814587358",
+  "title": "The Egglympics",
+  "author": "Simple Shark",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2814587358",
+  "size": 160814785,
+  "files": [
+    {
+      "name": "SharkEgglympics.udk",
+      "size": 160814785,
+      "sha256": "0010f952b52d55c13ae9788c9d76d0493561ee763b6bce2dc44a8a1c35506ed8",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2814587358_SharkEgglympics.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

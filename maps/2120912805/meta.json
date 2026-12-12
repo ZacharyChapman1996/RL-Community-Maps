@@ -1,0 +1,16 @@
+{
+  "steamId": "2120912805",
+  "title": "Impossible Rings",
+  "author": "Whifftastic",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2120912805",
+  "size": 15302914,
+  "files": [
+    {
+      "name": "WhiffRings1.udk",
+      "size": 15302914,
+      "sha256": "88ddaae16f9785a19cbd686b88b96a36ee17a70b71cdfe41d2a5e3e29742626d",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2120912805/WhiffRings1.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

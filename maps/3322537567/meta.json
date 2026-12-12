@@ -1,0 +1,16 @@
+{
+  "steamId": "3322537567",
+  "title": "Erazer Challenges",
+  "author": "gidek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3322537567",
+  "size": 341747449,
+  "files": [
+    {
+      "name": "ErazerChallenges.udk",
+      "size": 341747449,
+      "sha256": "a1787462fb1b6e7ffb2ccf5777e0cd5c5ef68a32c37170f607d780ab06e3fc37",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/3322537567_ErazerChallenges.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

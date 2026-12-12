@@ -1,0 +1,16 @@
+{
+  "steamId": "2134325899",
+  "title": "City Scape (THE PIT)",
+  "author": "CodeRed",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2134325899",
+  "size": 22792799,
+  "files": [
+    {
+      "name": "Tutorial.udk",
+      "size": 22792799,
+      "sha256": "b9be0162f2e7a0c81b43b67ed9f1f02bc0f21477a34e56a80997cdfa4bc59b7e",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2134325899/Tutorial.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2236111069",
+  "title": "Rocket Labs: Escape Game!",
+  "author": "Ecrase-Patate",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2236111069",
+  "size": 473051429,
+  "files": [
+    {
+      "name": "Lab_Mod.udk",
+      "size": 473051429,
+      "sha256": "b34d3f777a0373b99849ec793ff69dbe79416890bcbeeab011b4cd61c200900b",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2236111069_Lab_Mod.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

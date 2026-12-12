@@ -1,0 +1,16 @@
+{
+  "steamId": "2208838559",
+  "title": "New rings map",
+  "author": "Zicronstorm",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2208838559",
+  "size": 66556097,
+  "files": [
+    {
+      "name": "ringsmap.udk",
+      "size": 66556097,
+      "sha256": "b80349fcfee04853fc398bc2182e45723e0222e5f35123cc26d404ac4337f08c",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2208838559/ringsmap.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2193084881",
+  "title": "Lethamyr's Beach Brawl",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2193084881",
+  "size": 44196580,
+  "files": [
+    {
+      "name": "LethBeachBrawl.udk",
+      "size": 44196580,
+      "sha256": "d61e7eb8e72e1b6787f7e76b125986b64e07e403e2f20f0f747ac50fdf5b83b4",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2193084881/LethBeachBrawl.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

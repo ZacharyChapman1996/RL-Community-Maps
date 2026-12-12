@@ -1,0 +1,16 @@
+{
+  "steamId": "2678044322",
+  "title": "Sideswipe2 3D",
+  "author": "Mr. Swaggles",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2678044322",
+  "size": 22743327,
+  "files": [
+    {
+      "name": "Sideswipe_3D.udk",
+      "size": 22743327,
+      "sha256": "feb8cc52beaa0f8c50b501aec8599384baea0eb09c8bda547a6cee27eb8351f0",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2678044322/Sideswipe_3D.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

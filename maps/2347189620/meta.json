@@ -1,0 +1,16 @@
+{
+  "steamId": "2347189620",
+  "title": "Among Us in Rocket League",
+  "author": "gidek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2347189620",
+  "size": 403782045,
+  "files": [
+    {
+      "name": "AmongUs.udk",
+      "size": 403782045,
+      "sha256": "384cd114b02078a680ddda357ed58b9c8356abbe7e257f212cf3806b0a53722a",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2347189620_AmongUs.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

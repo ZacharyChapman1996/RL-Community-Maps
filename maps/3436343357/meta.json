@@ -1,0 +1,16 @@
+{
+  "steamId": "3436343357",
+  "title": "Ice Ice Outpost - Speedrun Edition",
+  "author": "Aquatavius",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3436343357",
+  "size": 221601603,
+  "files": [
+    {
+      "name": "iceiceoutpostspeedrunedition.udk",
+      "size": 221601603,
+      "sha256": "2f39a32ae8dd05411e8c8f027ff97f9031996248c7fe747687c3e89ec3f5e736",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/3436343357_iceiceoutpostspeedrunedition.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

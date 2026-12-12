@@ -1,0 +1,16 @@
+{
+  "steamId": "814164094",
+  "title": "Aerial Training",
+  "author": "thanrek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=814164094",
+  "size": 5237732,
+  "files": [
+    {
+      "name": "aerial.udk",
+      "size": 5237732,
+      "sha256": "ef03751a8bb660144d58490ae8a2e841e3bb7ec9a8974e69ee595ccc6da6f584",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/814164094/aerial.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

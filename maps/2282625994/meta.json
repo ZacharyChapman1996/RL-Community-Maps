@@ -1,0 +1,16 @@
+{
+  "steamId": "2282625994",
+  "title": "The Maze (Now Completable)",
+  "author": "Simple Shark",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2282625994",
+  "size": 13329413,
+  "files": [
+    {
+      "name": "Maze.udk",
+      "size": 13329413,
+      "sha256": "8f6e193a31e288a062122114bc070f79939fa9fa5fa665a978e52ae20787faa9",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2282625994/Maze.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

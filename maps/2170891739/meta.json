@@ -1,0 +1,16 @@
+{
+  "steamId": "2170891739",
+  "title": "Boosted RMP Arena",
+  "author": "jubi",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2170891739",
+  "size": 105864772,
+  "files": [
+    {
+      "name": "RMP_Arena.udk",
+      "size": 105864772,
+      "sha256": "2fe21d66d263c2a059166fa461e1edbc1ed45e2a1e671e3a43170655182130b4",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2170891739_RMP_Arena.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

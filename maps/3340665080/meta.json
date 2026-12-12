@@ -1,0 +1,16 @@
+{
+  "steamId": "3340665080",
+  "title": "Immortals Progressive Island",
+  "author": "Simple Shark",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3340665080",
+  "size": 831466438,
+  "files": [
+    {
+      "name": "IPI_CombinedV2.udk",
+      "size": 831466438,
+      "sha256": "b5f869d836a0f3bf4ce5edfb1cd9666fb6d618d5e7f376d0d4626b16a40279a8",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/3340665080_IPI_CombinedV2.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2158336944",
+  "title": "Impossible Rings 2 [No Reset Version]",
+  "author": "Whifftastic",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2158336944",
+  "size": 114862344,
+  "files": [
+    {
+      "name": "IR2NR.udk",
+      "size": 114862344,
+      "sha256": "7a57f9d6cad84297be67f45c8584e0be7a613466c726ece5e416bae00fcd41f7",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2158336944_IR2NR.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

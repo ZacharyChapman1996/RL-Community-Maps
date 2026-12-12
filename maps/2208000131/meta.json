@@ -1,0 +1,16 @@
+{
+  "steamId": "2208000131",
+  "title": "Lethamyr's Standard Dropshot",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2208000131",
+  "size": 29785157,
+  "files": [
+    {
+      "name": "LethDropshot.udk",
+      "size": 29785157,
+      "sha256": "aa665bb47493abe44d78c4fe979fc8de144e7300c205d4996ef057f012ef33f2",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2208000131/LethDropshot.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

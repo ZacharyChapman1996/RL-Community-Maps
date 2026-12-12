@@ -1,0 +1,16 @@
+{
+  "steamId": "814218628",
+  "title": "Dribbling Challenge 1.2",
+  "author": "French Fries",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=814218628",
+  "size": 11113480,
+  "files": [
+    {
+      "name": "Dribbling.udk",
+      "size": 11113480,
+      "sha256": "1d858e5b70fce20d47e7c267182fac8fcb2b178d0c5b5265e6d52c14ccc788d3",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/814218628/Dribbling.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

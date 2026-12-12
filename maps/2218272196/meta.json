@@ -1,0 +1,16 @@
+{
+  "steamId": "2218272196",
+  "title": "Lethamyr's Fall Guys in Rocket League (Description)",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2218272196",
+  "size": 388933545,
+  "files": [
+    {
+      "name": "LethFallGuys.udk",
+      "size": 388933545,
+      "sha256": "1a1b1b68c9961f7e2bc4992cebdcb74541ad202036a447fae1a0a3cdff66ea68",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2218272196_LethFallGuys.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

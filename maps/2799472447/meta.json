@@ -1,0 +1,16 @@
+{
+  "steamId": "2799472447",
+  "title": "The Path",
+  "author": "dirtydaub",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2799472447",
+  "size": 504291165,
+  "files": [
+    {
+      "name": "ThePath.udk",
+      "size": 504291165,
+      "sha256": "46b04f141db89a7cbe596d3154941e80d3c6f29533fecaa85739ac9030597c39",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2799472447_ThePath.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

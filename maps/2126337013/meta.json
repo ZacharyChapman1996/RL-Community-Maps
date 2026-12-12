@@ -1,0 +1,16 @@
+{
+  "steamId": "2126337013",
+  "title": "Parkour Course V2",
+  "author": "Soll ich Dich mitnehmen?",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2126337013",
+  "size": 18151699,
+  "files": [
+    {
+      "name": "parkoursecond.udk",
+      "size": 18151699,
+      "sha256": "00b0120f02c115375aed6229e892cb66a0e8771d22180a58bb7c4c24a83b4bb2",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2126337013/parkoursecond.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

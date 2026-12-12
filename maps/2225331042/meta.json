@@ -1,0 +1,16 @@
+{
+  "steamId": "2225331042",
+  "title": "Dude, where's the ball?",
+  "author": "FroYo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2225331042",
+  "size": 121824076,
+  "files": [
+    {
+      "name": "Jungle.udk",
+      "size": 121824076,
+      "sha256": "cd0df7d5dcf0deba88dc9a3af3e458c012bdf5cf95a8a0cdc5c0b75e39e30fa3",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2225331042_Jungle.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

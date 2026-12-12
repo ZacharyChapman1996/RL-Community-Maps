@@ -1,0 +1,16 @@
+{
+  "steamId": "2790170835",
+  "title": "Yoshi Circuit - MKRL: Built-In Timer + Better Spawn | Speedrun Edition",
+  "author": "Aquatavius",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2790170835",
+  "size": 193446094,
+  "files": [
+    {
+      "name": "YoshiCircuitTimer.udk",
+      "size": 193446094,
+      "sha256": "bdd2f70f09ac5f46ce3bd698270be0c2b656f7a2a354490492424450cebc779f",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2790170835_YoshiCircuitTimer.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

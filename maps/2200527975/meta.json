@@ -1,0 +1,16 @@
+{
+  "steamId": "2200527975",
+  "title": "Lethamyr's Inside Out",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2200527975",
+  "size": 48133641,
+  "files": [
+    {
+      "name": "LethInsideOut.udk",
+      "size": 48133641,
+      "sha256": "6ce419f1dc4714f43a1bb71d1fed9bc56403590cf7d905210fb1b53d18a4548c",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2200527975/LethInsideOut.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

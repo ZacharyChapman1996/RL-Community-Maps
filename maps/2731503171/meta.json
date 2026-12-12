@@ -1,0 +1,16 @@
+{
+  "steamId": "2731503171",
+  "title": "The Mash-Up Museum",
+  "author": "Ecrase-Patate",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2731503171",
+  "size": 281039730,
+  "files": [
+    {
+      "name": "TheMashUpMuseum.udk",
+      "size": 281039730,
+      "sha256": "eff6d408a7f23e360ac55e81d0041b8a35ebe8b0b067e39498a9f2bc19d7b341",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2731503171_TheMashUpMuseum.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

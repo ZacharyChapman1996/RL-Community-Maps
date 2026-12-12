@@ -1,0 +1,16 @@
+{
+  "steamId": "3141801009",
+  "title": "nytro rampo",
+  "author": "Evan",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3141801009",
+  "size": 143519912,
+  "files": [
+    {
+      "name": "nytro_freestyle_ramps.udk",
+      "size": 143519912,
+      "sha256": "0173e816db7156c89de8490627234e0e77d3533d52cfa286f01469ce0b99634f",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/3141801009_nytro_freestyle_ramps.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

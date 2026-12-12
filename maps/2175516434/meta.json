@@ -1,0 +1,16 @@
+{
+  "steamId": "2175516434",
+  "title": "Lethamyr's Forest",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2175516434",
+  "size": 237013577,
+  "files": [
+    {
+      "name": "LethForest.udk",
+      "size": 237013577,
+      "sha256": "4d420c5851c5b77a61a6d79820684b14d1a897ab01eba3fdc2ac7cfe2cbeef9b",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2175516434_LethForest.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

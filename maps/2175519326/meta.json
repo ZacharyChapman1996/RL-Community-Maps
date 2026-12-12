@@ -1,0 +1,16 @@
+{
+  "steamId": "2175519326",
+  "title": "Lethamyr's Volcano Sumo!",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2175519326",
+  "size": 129619980,
+  "files": [
+    {
+      "name": "LethSumoVolcano.udk",
+      "size": 129619980,
+      "sha256": "dd69e15bcdc0705d69961a8db07706ecfa9d526b592d26c9169e602c83c41d34",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2175519326_LethSumoVolcano.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

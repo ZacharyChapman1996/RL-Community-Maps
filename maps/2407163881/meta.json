@@ -1,0 +1,16 @@
+{
+  "steamId": "2407163881",
+  "title": "TrainingShop",
+  "author": "nytro salad",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2407163881",
+  "size": 36596927,
+  "files": [
+    {
+      "name": "TrainingShopFix.udk",
+      "size": 36596927,
+      "sha256": "026994a9d324f444ff7bf65e0972f27d395189229769e58973257b35792ddcd9",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2407163881/TrainingShopFix.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

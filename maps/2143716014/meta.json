@@ -1,0 +1,16 @@
+{
+  "steamId": "2143716014",
+  "title": "Lethamyr's Hospital Hide n Seek",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2143716014",
+  "size": 163625987,
+  "files": [
+    {
+      "name": "LethHospitalHnS.udk",
+      "size": 163625987,
+      "sha256": "edfd5f0066865e6b2da03ca5f04ce2467bdfce2b239ed35630e8bf8d955f6958",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2143716014_LethHospitalHnS.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

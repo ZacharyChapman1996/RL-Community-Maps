@@ -1,0 +1,16 @@
+{
+  "steamId": "2541758604",
+  "title": "Lethamyr's Tiny Rings Map",
+  "author": "liz",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2541758604",
+  "size": 292270213,
+  "files": [
+    {
+      "name": "LethGlacialRings.udk",
+      "size": 292270213,
+      "sha256": "3fac3d186caf1d237788f3a57840541c782aa7b3059bfdf747825c30b8d6e363",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2541758604_LethGlacialRings.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

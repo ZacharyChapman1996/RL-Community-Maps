@@ -1,0 +1,16 @@
+{
+  "steamId": "2611039001",
+  "title": "Intermediate (or not) Dribble Map",
+  "author": "Hize",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2611039001",
+  "size": 3389815,
+  "files": [
+    {
+      "name": "Hize_DribbleMap.udk",
+      "size": 3389815,
+      "sha256": "ef6bb860441bef1c2646427505958494c83c27ea9012be214848a3e3940b1481",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2611039001/Hize_DribbleMap.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

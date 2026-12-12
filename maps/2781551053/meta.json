@@ -1,0 +1,16 @@
+{
+  "steamId": "2781551053",
+  "title": "100 Ankh Egyptian Parkour",
+  "author": "ThundaSurge",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2781551053",
+  "size": 274778782,
+  "files": [
+    {
+      "name": "100AnkhEgyptianParkour.udk",
+      "size": 274778782,
+      "sha256": "31ad5201977a4fc4f6810fb3fb138a146b312b531cb5ad9b65728fdab8a45feb",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2781551053_100AnkhEgyptianParkour.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

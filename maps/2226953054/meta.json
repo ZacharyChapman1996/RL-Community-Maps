@@ -1,0 +1,16 @@
+{
+  "steamId": "2226953054",
+  "title": "Lethamyr's Dartboard",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2226953054",
+  "size": 597408729,
+  "files": [
+    {
+      "name": "LethDartBoard.udk",
+      "size": 597408729,
+      "sha256": "06d8363751516b0bbd68772cf4b12ae5fdca22c33f0567d1e4e0636f2058971f",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2226953054_LethDartBoard.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

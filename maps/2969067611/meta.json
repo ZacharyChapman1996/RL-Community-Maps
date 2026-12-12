@@ -1,0 +1,16 @@
+{
+  "steamId": "2969067611",
+  "title": "Algo's Pictionary",
+  "author": "Algo_RL",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2969067611",
+  "size": 40908136,
+  "files": [
+    {
+      "name": "algopictionary.udk",
+      "size": 40908136,
+      "sha256": "64ef6e48c5f423f4cc12ee9fef99862f6aeea2136293564343b269bd5a8d5e62",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2969067611/algopictionary.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2204381361",
+  "title": "Panic's Air Race: Beach (Rings)",
+  "author": "Panic",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2204381361",
+  "size": 232706900,
+  "files": [
+    {
+      "name": "PanicsAirRace.udk",
+      "size": 232706900,
+      "sha256": "14e6bb8b7d2d9f483affae2dcc0e75cc252473086f9dd09baf1197d0a96087b6",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2204381361_PanicsAirRace.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

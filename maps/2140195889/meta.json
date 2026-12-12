@@ -1,0 +1,16 @@
+{
+  "steamId": "2140195889",
+  "title": "sidewaller",
+  "author": "Evan",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2140195889",
+  "size": 5889419,
+  "files": [
+    {
+      "name": "sidewall5.udk",
+      "size": 5889419,
+      "sha256": "0c0a391cb2f9d1c5aa1d0454a00d041c9878d2183b68e9c5820c46bb21a639f2",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2140195889/sidewall5.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}
