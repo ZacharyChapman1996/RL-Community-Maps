@@ -1,0 +1,16 @@
+{
+  "steamId": "1964559646",
+  "title": "Playgroundv2",
+  "author": "kitty cat",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1964559646",
+  "size": 4252255,
+  "files": [
+    {
+      "name": "playground.udk",
+      "size": 4252255,
+      "sha256": "b9bc6f0b74d1be32746bf71e3a587e70ad9c0d08328479ef94aa23d404b7c07d",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1964559646/playground.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

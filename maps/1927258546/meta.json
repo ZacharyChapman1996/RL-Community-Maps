@@ -1,0 +1,16 @@
+{
+  "steamId": "1927258546",
+  "title": "Canyon",
+  "author": "CinderBlock",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1927258546",
+  "size": 364898322,
+  "files": [
+    {
+      "name": "Canyon.udk",
+      "size": 364898322,
+      "sha256": "891048e72850685cb6166320472ebf86fa099ac9caa09baedfc6029cad5470a5",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1927258546_Canyon.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

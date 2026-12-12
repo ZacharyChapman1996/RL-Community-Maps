@@ -1,0 +1,16 @@
+{
+  "steamId": "2018200536",
+  "title": "Chaos Wizard's Fish Bowl",
+  "author": "L",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2018200536",
+  "size": 208207738,
+  "files": [
+    {
+      "name": "FishBowl.udk",
+      "size": 208207738,
+      "sha256": "51a8d210c259f15d662b7416805602885ae250ea37783cdc0b1205b457ba5be7",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2018200536_FishBowl.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

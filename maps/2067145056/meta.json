@@ -1,0 +1,16 @@
+{
+  "steamId": "2067145056",
+  "title": "Lethamyr's Wario's Goldmine",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2067145056",
+  "size": 224391252,
+  "files": [
+    {
+      "name": "LethGoldMine.udk",
+      "size": 224391252,
+      "sha256": "ce59b68753936e9c9f7552714c8b27df367128bd74244712c53ee01c653ed762",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2067145056_LethGoldMine.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2097503172",
+  "title": "The Rocket League Fashion Show",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2097503172",
+  "size": 519299297,
+  "files": [
+    {
+      "name": "LethRunway.udk",
+      "size": 519299297,
+      "sha256": "8a81a90472ecea5f9829de478bfbba03f44b7bdd85a68826ea054102723f953c",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2097503172_LethRunway.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

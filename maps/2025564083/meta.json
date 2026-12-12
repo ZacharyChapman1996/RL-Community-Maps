@@ -1,0 +1,16 @@
+{
+  "steamId": "2025564083",
+  "title": "Lethamyr's Giant Rings Map",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2025564083",
+  "size": 328252398,
+  "files": [
+    {
+      "name": "LethGlacialRings.udk",
+      "size": 328252398,
+      "sha256": "54b3e0050fdd0cd5db9d683a63c0e042150dc69082a8b872db41ca1fb5038724",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2025564083_LethGlacialRings.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

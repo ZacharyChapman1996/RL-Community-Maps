@@ -1,0 +1,16 @@
+{
+  "steamId": "2018269238",
+  "title": "Chaos Wizard's Skee Ball",
+  "author": "L",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2018269238",
+  "size": 53561074,
+  "files": [
+    {
+      "name": "Skeeball2020.udk",
+      "size": 53561074,
+      "sha256": "4682638446a94d17a9d36ee89703a69e89c14d88c8f439b1a704cedfe2c9bc2d",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2018269238/Skeeball2020.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

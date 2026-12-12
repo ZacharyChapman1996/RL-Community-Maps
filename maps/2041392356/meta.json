@@ -1,0 +1,16 @@
+{
+  "steamId": "2041392356",
+  "title": "Lethamyr's Mario Kart Skyscraper",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2041392356",
+  "size": 28543377,
+  "files": [
+    {
+      "name": "LethSkyscraper.udk",
+      "size": 28543377,
+      "sha256": "a6a2b53441e84b2b2f643554bc5cb89035dbfc430cc018d50f67d320c3a4e165",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2041392356/LethSkyscraper.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

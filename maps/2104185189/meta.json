@@ -1,0 +1,16 @@
+{
+  "steamId": "2104185189",
+  "title": "Lethamyr's Lava Rings",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2104185189",
+  "size": 291010653,
+  "files": [
+    {
+      "name": "LethLavaRings1.udk",
+      "size": 291010653,
+      "sha256": "0a89320c55b80f52d2e24cc7da98ccb3876eb27e0e5f9cbf85214265d6674dc0",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2104185189_LethLavaRings1.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

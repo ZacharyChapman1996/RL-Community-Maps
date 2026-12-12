@@ -1,0 +1,16 @@
+{
+  "steamId": "1982322601",
+  "title": "Lethamyr's Rainbow Road (MK64)",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1982322601",
+  "size": 7671203,
+  "files": [
+    {
+      "name": "RainbowRoad64.udk",
+      "size": 7671203,
+      "sha256": "9358a518924a17f6661d655a07c8ddd8aeb311169612f99d776e5ab512825870",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1982322601/RainbowRoad64.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

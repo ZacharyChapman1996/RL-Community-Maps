@@ -1,0 +1,16 @@
+{
+  "steamId": "1973552577",
+  "title": "Lethamyr's RL Sumo",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1973552577",
+  "size": 45293526,
+  "files": [
+    {
+      "name": "SumoBattle.udk",
+      "size": 45293526,
+      "sha256": "d844b999f16446ea59c2a9295162de1c2f7befeb355341d289c767a2828b0ed2",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1973552577/SumoBattle.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

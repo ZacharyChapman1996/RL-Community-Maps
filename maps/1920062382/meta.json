@@ -1,0 +1,16 @@
+{
+  "steamId": "1920062382",
+  "title": "WallBreaker Map By glhglh",
+  "author": "glhglh",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920062382",
+  "size": 7336016,
+  "files": [
+    {
+      "name": "GHWallBreaker.udk",
+      "size": 7336016,
+      "sha256": "db4272ac3a934f7e10c782c6e13658e3b22985f09f53f07a9ce2021e732de789",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1920062382/GHWallBreaker.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2022663287",
+  "title": "Lethamyr's Foosball Table 2.0",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2022663287",
+  "size": 144001507,
+  "files": [
+    {
+      "name": "LethFoosball.udk",
+      "size": 144001507,
+      "sha256": "d0f2f2ff23ffb983c50403d95ea3616a975aa3ffe517d9214de61f422e3bb23c",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2022663287_LethFoosball.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1961205463",
+  "title": "[broken]Team Nytro Workshop Map -By Evan & Novel",
+  "author": "Evan",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961205463",
+  "size": 300309373,
+  "files": [
+    {
+      "name": "NytroMap.udk",
+      "size": 300309373,
+      "sha256": "b8c2759f36229c8bb0dd1ddb852854bb2400dd0a97429ada2b36c6118ac338f6",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1961205463_NytroMap.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

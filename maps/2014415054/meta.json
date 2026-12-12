@@ -1,0 +1,16 @@
+{
+  "steamId": "2014415054",
+  "title": "Skatepark Arena",
+  "author": "FroYo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2014415054",
+  "size": 49702580,
+  "files": [
+    {
+      "name": "Skatepark-Arena.udk",
+      "size": 49702580,
+      "sha256": "7d9f096e9ddbe3540504598ef6307bceb6ab1d6d8edd27eb8ae9852f1a1cd439",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2014415054/Skatepark-Arena.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

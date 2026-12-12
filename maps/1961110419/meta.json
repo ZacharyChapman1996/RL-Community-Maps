@@ -1,0 +1,16 @@
+{
+  "steamId": "1961110419",
+  "title": "Lethamyr's Basketball Court",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1961110419",
+  "size": 154080124,
+  "files": [
+    {
+      "name": "BBall.udk",
+      "size": 154080124,
+      "sha256": "f15a467aff56bf72d0fd9d52c3819952e4e0b60e21fe7ace58e8d1afabeb4e51",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1961110419_BBall.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

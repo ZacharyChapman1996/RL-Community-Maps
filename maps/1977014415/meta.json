@@ -1,0 +1,16 @@
+{
+  "steamId": "1977014415",
+  "title": "Lethamyr's Bouncy Castle!",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1977014415",
+  "size": 121653010,
+  "files": [
+    {
+      "name": "BouncyCastle.udk",
+      "size": 121653010,
+      "sha256": "facdb6caf2339240bbde377d1ad569c352ce7297b87a8f5d90dac6128b7c7bca",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1977014415_BouncyCastle.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

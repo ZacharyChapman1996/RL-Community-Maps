@@ -1,0 +1,16 @@
+{
+  "steamId": "2105325631",
+  "title": "Lethamyr's Star Wars Map",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2105325631",
+  "size": 254668740,
+  "files": [
+    {
+      "name": "LethStarWars.udk",
+      "size": 254668740,
+      "sha256": "4d9811338c2551eb6338763345a37e3c56975f824b0bb84711c791ce18ccf093",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2105325631_LethStarWars.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

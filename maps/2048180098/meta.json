@@ -1,0 +1,16 @@
+{
+  "steamId": "2048180098",
+  "title": "Tuberacing",
+  "author": "FroYo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2048180098",
+  "size": 192720806,
+  "files": [
+    {
+      "name": "Tubes.udk",
+      "size": 192720806,
+      "sha256": "13a2c38238de52e5703887c99f1deeb516137e6f9387d0ab2a066f830c39fb3f",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2048180098_Tubes.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

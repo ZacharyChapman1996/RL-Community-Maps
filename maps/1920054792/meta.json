@@ -1,0 +1,16 @@
+{
+  "steamId": "1920054792",
+  "title": "Pong Map By glhglh",
+  "author": "glhglh",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1920054792",
+  "size": 11801635,
+  "files": [
+    {
+      "name": "GHPong.udk",
+      "size": 11801635,
+      "sha256": "0f2a7a382d305b7daf728a40b9b9610214e8e92e7de52356d9864af252a20b5d",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1920054792/GHPong.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2018214879",
+  "title": "Lethamyr's Pitch Black Pitch",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2018214879",
+  "size": 17168718,
+  "files": [
+    {
+      "name": "LethPitchBlack.udk",
+      "size": 17168718,
+      "sha256": "ddeaa84d9c444891931110305504f8c2d1cfdec7fba076dbe787e81a25dfa1ff",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2018214879/LethPitchBlack.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

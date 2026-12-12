@@ -1,0 +1,16 @@
+{
+  "steamId": "2088284631",
+  "title": "Lethamyr's Miniature Pool Table",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2088284631",
+  "size": 594849857,
+  "files": [
+    {
+      "name": "LethRCPoolTable.udk",
+      "size": 594849857,
+      "sha256": "60478cb1b9762b7e64c0108425e8bd42eea55b289d71ca5af61e974485970523",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2088284631_LethRCPoolTable.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

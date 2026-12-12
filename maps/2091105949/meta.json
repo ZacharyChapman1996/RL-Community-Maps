@@ -1,0 +1,16 @@
+{
+  "steamId": "2091105949",
+  "title": "Lethamyr's Hoops Stadium",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2091105949",
+  "size": 63473567,
+  "files": [
+    {
+      "name": "LethHoopsStadium.udk",
+      "size": 63473567,
+      "sha256": "abeddb6a8003253d1dfc5e96e801b24645f5f0085281cb437323b92d43ba4a81",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2091105949/LethHoopsStadium.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

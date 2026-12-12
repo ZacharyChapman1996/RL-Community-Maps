@@ -1,0 +1,16 @@
+{
+  "steamId": "1894411230",
+  "title": "Snowy Mountain - Proof of Concept",
+  "author": "CinderBlock",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1894411230",
+  "size": 747925376,
+  "files": [
+    {
+      "name": "TerrainProofOfConcept.udk",
+      "size": 747925376,
+      "sha256": "445c07834fd5ab25c0189ef38af7b9e819a8f6f3c8a4159c44404ef84efbc121",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1894411230_TerrainProofOfConcept.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

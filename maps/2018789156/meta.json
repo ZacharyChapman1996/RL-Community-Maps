@@ -1,0 +1,16 @@
+{
+  "steamId": "2018789156",
+  "title": "Lethamyr's Mayan Pitz",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2018789156",
+  "size": 499528432,
+  "files": [
+    {
+      "name": "LethMayanPitz.udk",
+      "size": 499528432,
+      "sha256": "ecdf79dee14f750c4a74aad18d8ed5c99d9c963d0b460fae3723072f8cdd6872",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2018789156_LethMayanPitz.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

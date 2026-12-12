@@ -1,0 +1,16 @@
+{
+  "steamId": "1919774645",
+  "title": "Mini Car Golf",
+  "author": "Bloappp",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1919774645",
+  "size": 221676091,
+  "files": [
+    {
+      "name": "MiniGolf.udk",
+      "size": 221676091,
+      "sha256": "9cd61274814b9612128cd307cb680d7e76e252e9a543a7d740a400f7723472e1",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1919774645_MiniGolf.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

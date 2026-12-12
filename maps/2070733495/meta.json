@@ -1,0 +1,16 @@
+{
+  "steamId": "2070733495",
+  "title": "sugpatchgfn",
+  "author": "pescu10",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2070733495",
+  "size": 0,
+  "files": [
+    {
+      "name": "Launcher.udk",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2070733495/Launcher.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

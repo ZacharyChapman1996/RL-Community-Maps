@@ -1,0 +1,16 @@
+{
+  "steamId": "2068713760",
+  "title": "Lethamyr's Permanent Heatseeker",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2068713760",
+  "size": 237107368,
+  "files": [
+    {
+      "name": "LethDungeonHeat.udk",
+      "size": 237107368,
+      "sha256": "abdadebc81b9a2cf88c901d39f8bf4db58333fb6d061b9f19a980241f34833ff",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2068713760_LethDungeonHeat.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

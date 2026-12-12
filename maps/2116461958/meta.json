@@ -1,0 +1,16 @@
+{
+  "steamId": "2116461958",
+  "title": "Lethamyr's Air Sumo",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2116461958",
+  "size": 49457770,
+  "files": [
+    {
+      "name": "LethSumoAir.udk",
+      "size": 49457770,
+      "sha256": "e9c070864c449d534e6bbb295047cd767679dae8eaaaa786e1728509bc09b6f8",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2116461958/LethSumoAir.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

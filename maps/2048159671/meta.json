@@ -1,0 +1,16 @@
+{
+  "steamId": "2048159671",
+  "title": "Lethamyr's 4-Square",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2048159671",
+  "size": 196224540,
+  "files": [
+    {
+      "name": "Leth4Square.udk",
+      "size": 196224540,
+      "sha256": "f3b56e9cd535399375745d5232b9ff7d0456975266f2f25741b7b09e149a61f7",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2048159671_Leth4Square.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

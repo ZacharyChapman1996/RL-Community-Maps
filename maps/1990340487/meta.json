@@ -1,0 +1,16 @@
+{
+  "steamId": "1990340487",
+  "title": "Lethamyr's Gladiator",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1990340487",
+  "size": 147991363,
+  "files": [
+    {
+      "name": "LethGladiator.udk",
+      "size": 147991363,
+      "sha256": "1d5f2ff48908d3b45e828e9c2d0d32a01fd4533314d89a8ab579040ac22032d1",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1990340487_LethGladiator.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

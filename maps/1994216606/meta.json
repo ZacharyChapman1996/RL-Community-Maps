@@ -1,0 +1,16 @@
+{
+  "steamId": "1994216606",
+  "title": "Lethamyr's Minecraft Map",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1994216606",
+  "size": 168167467,
+  "files": [
+    {
+      "name": "LethMinecraft.udk",
+      "size": 168167467,
+      "sha256": "9aa25d6b7ff1eeec0cf80c3730c4724764f9a52ca83d52485e19631de8007c20",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1994216606_LethMinecraft.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1906378036",
+  "title": "Aim training - By CoCo",
+  "author": "CoCo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1906378036",
+  "size": 80244835,
+  "files": [
+    {
+      "name": "AimTrainingRL.udk",
+      "size": 80244835,
+      "sha256": "95c2ba7b3ec68743b0c77651a121eed0d4e1111b512bb70b34bef8f3588f8c52",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1906378036/AimTrainingRL.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

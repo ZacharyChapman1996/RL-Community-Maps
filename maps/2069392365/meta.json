@@ -1,0 +1,16 @@
+{
+  "steamId": "2069392365",
+  "title": "Lethamyr's Heatseeker Tennis",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2069392365",
+  "size": 259325402,
+  "files": [
+    {
+      "name": "LethDungeonHeatWall.udk",
+      "size": 259325402,
+      "sha256": "01d12bac5dc68783a22879ec56df815c1b0adcaede1c880985528fe0a08375b5",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2069392365_LethDungeonHeatWall.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

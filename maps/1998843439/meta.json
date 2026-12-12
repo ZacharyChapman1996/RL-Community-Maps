@@ -1,0 +1,16 @@
+{
+  "steamId": "1998843439",
+  "title": "Lethuigi's Mansion",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1998843439",
+  "size": 5249209,
+  "files": [
+    {
+      "name": "Mansion.udk",
+      "size": 5249209,
+      "sha256": "af421e3a7e65ace29a635dc29829b80eaafae77984c6bb91b2a80f6bbf3f614b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1998843439/Mansion.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

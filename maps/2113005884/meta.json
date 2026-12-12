@@ -1,0 +1,16 @@
+{
+  "steamId": "2113005884",
+  "title": "Dinosaurs",
+  "author": "FroYo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2113005884",
+  "size": 128596846,
+  "files": [
+    {
+      "name": "Dinosaurs.udk",
+      "size": 128596846,
+      "sha256": "ff5152ae3e3dbba287a33c11f777294e61ecfe0cf39c7176fa9cd40c33ff9ce3",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2113005884_Dinosaurs.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

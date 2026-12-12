@@ -1,0 +1,16 @@
+{
+  "steamId": "2008755597",
+  "title": "Lethamyr's Floor Is Lava Map",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2008755597",
+  "size": 153612004,
+  "files": [
+    {
+      "name": "LethFloorIsLava.udk",
+      "size": 153612004,
+      "sha256": "a80c7a7cfd50c64f68f755b08468dd8cd9698bb348a2c998703c47b3621f746a",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2008755597_LethFloorIsLava.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

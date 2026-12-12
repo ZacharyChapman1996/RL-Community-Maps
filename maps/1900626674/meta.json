@@ -1,0 +1,16 @@
+{
+  "steamId": "1900626674",
+  "title": "Racing - Circuit 23 (Updated to v1.01 lap system overhaul and lots other)",
+  "author": "BIGROBizzle",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1900626674",
+  "size": 111177695,
+  "files": [
+    {
+      "name": "Circuit23_P.udk",
+      "size": 111177695,
+      "sha256": "1ae37733f52a0cd6e8ddab23cde773395e0f4a987c6eed1fa08c0df8f226dbd4",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1900626674_Circuit23_P.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

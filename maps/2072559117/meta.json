@@ -1,0 +1,16 @@
+{
+  "steamId": "2072559117",
+  "title": "Lethamyr's Tetherball (tetherball.dll required)",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2072559117",
+  "size": 82827362,
+  "files": [
+    {
+      "name": "LethTetherball.udk",
+      "size": 82827362,
+      "sha256": "f11e4df831202f0cf35a47f0ff6e96edf2752ba444650c20c28ec8c8949e62d6",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2072559117/LethTetherball.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

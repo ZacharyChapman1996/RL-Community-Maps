@@ -1,0 +1,16 @@
+{
+  "steamId": "2001266696",
+  "title": "Lethamyr's Pyramids",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2001266696",
+  "size": 188608332,
+  "files": [
+    {
+      "name": "LethPyramids.udk",
+      "size": 188608332,
+      "sha256": "705cbbdf327ac61cad9041865f29f591961decb13f8dadd3ebbce9b482355021",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2001266696_LethPyramids.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1917355948",
+  "title": "Lethamyr's 2Fort (Team Fortress 2)",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1917355948",
+  "size": 933755502,
+  "files": [
+    {
+      "name": "2Fort.udk",
+      "size": 933755502,
+      "sha256": "e0b046215538b0c981364edd70305efa6ca4656d065725a583b53a5efc29a706",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1917355948_2Fort.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

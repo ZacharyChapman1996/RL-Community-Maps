@@ -1,0 +1,16 @@
+{
+  "steamId": "2066079035",
+  "title": "RL Custom Training Map but with NO Gravity",
+  "author": "Ebarra0",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2066079035",
+  "size": 16636886,
+  "files": [
+    {
+      "name": "TestG.udk",
+      "size": 16636886,
+      "sha256": "e0cb281434df8c136c51a5f30fd4573bdeba88d7e52cf47acbec21486dc1c7ff",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2066079035/TestG.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1872143687",
+  "title": "GOI_StartersCup - v1.02 (Mesh fixes, bug fixes, QOL)",
+  "author": "BIGROBizzle",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1872143687",
+  "size": 132506193,
+  "files": [
+    {
+      "name": "GOI_P.udk",
+      "size": 132506193,
+      "sha256": "228add4b17de4416585161bccb07f5ca4559272d252151d1dc33a76956a8f723",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1872143687_GOI_P.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

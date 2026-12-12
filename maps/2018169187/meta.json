@@ -1,0 +1,16 @@
+{
+  "steamId": "2018169187",
+  "title": "Chaos Wizard's Arcade Hoops",
+  "author": "L",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2018169187",
+  "size": 83446081,
+  "files": [
+    {
+      "name": "ArcadeHoops.udk",
+      "size": 83446081,
+      "sha256": "6200a8bb3f70bc7adc02a0a163cd87acff5183d5164d9d6a9ffdcfc12f40ae7c",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2018169187/ArcadeHoops.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

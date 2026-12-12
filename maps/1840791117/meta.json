@@ -1,0 +1,16 @@
+{
+  "steamId": "1840791117",
+  "title": "SkyBlock -By Evan",
+  "author": "Evan",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1840791117",
+  "size": 17326541,
+  "files": [
+    {
+      "name": "skyblock_2.udk",
+      "size": 17326541,
+      "sha256": "ff085db45df3dd9e31101d1fb59d28edc8417105dec37c9392d83566d5ac6266",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1840791117/skyblock_2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "2116244468",
+  "title": "Lucid Rings",
+  "author": "Whifftastic",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2116244468",
+  "size": 103101563,
+  "files": [
+    {
+      "name": "WhiffRings2.udk",
+      "size": 103101563,
+      "sha256": "5f236bae3b45780e1800cf71ab48970e96725419f1b2d47214219c359cd38cde",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/2116244468_WhiffRings2.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

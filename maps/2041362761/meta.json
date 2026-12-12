@@ -1,0 +1,16 @@
+{
+  "steamId": "2041362761",
+  "title": "Lethamyr's Squash Court",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2041362761",
+  "size": 27320045,
+  "files": [
+    {
+      "name": "LethSquashCourt.udk",
+      "size": 27320045,
+      "sha256": "82a2f343a5b262d4cf47e0bc99f0289212819aac680ea930ddb2e3bf01df6d7f",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/2041362761/LethSquashCourt.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

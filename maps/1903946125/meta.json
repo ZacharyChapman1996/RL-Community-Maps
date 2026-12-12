@@ -1,0 +1,16 @@
+{
+  "steamId": "1903946125",
+  "title": "Lethamyr's Dribble Challenge",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1903946125",
+  "size": 247947020,
+  "files": [
+    {
+      "name": "LethDribble.udk",
+      "size": 247947020,
+      "sha256": "258f40651c2e09bd9559b674ee5eb3f657a5dbd3aadc3e0b8ff3ee7b2390b63d",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1903946125_LethDribble.udk",
+      "hostedIn": "release"
+    }
+  ]
+}
