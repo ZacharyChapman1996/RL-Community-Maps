@@ -1,0 +1,16 @@
+{
+  "steamId": "828724949",
+  "title": "RedPikeArena",
+  "author": "MCB | Liquid MuggedByaCoffeBean",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=828724949",
+  "size": 19121375,
+  "files": [
+    {
+      "name": "Redpike_ar.udk",
+      "size": 19121375,
+      "sha256": "d136ed62ff6c2f1ae8cfdb4daf7ce8f5f4715bbba266418ce9895d92e8024058",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/828724949/Redpike_ar.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

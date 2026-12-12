@@ -1,0 +1,16 @@
+{
+  "steamId": "815273262",
+  "title": "Desert Park Night",
+  "author": "Miko",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=815273262",
+  "size": 6327831,
+  "files": [
+    {
+      "name": "DesertParkNight.udk",
+      "size": 6327831,
+      "sha256": "aad9bdd5d2101fa13c6b3c9727aa35d74320db63b661e8952c557db748bb55ea",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/815273262/DesertParkNight.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

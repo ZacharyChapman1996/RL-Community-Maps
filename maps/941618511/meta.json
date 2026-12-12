@@ -1,0 +1,16 @@
+{
+  "steamId": "941618511",
+  "title": "Waterball",
+  "author": "Spell",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=941618511",
+  "size": 36502902,
+  "files": [
+    {
+      "name": "WaterPolo_P_v1.udk",
+      "size": 36502902,
+      "sha256": "7c69e8e323b0ee8a922f541efd50c1cbc323d0ae77a6df69b316c3a4ac739af8",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/941618511/WaterPolo_P_v1.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

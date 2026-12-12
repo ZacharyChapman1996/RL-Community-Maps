@@ -1,0 +1,16 @@
+{
+  "steamId": "860554581",
+  "title": "My playground",
+  "author": "CoCo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=860554581",
+  "size": 25227057,
+  "files": [
+    {
+      "name": "downhill.udk",
+      "size": 25227057,
+      "sha256": "95c154e96962a85122e087cdb1a650c33d5cbef623353beb4115fbb51589c748",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/860554581/downhill.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

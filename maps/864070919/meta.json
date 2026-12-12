@@ -1,0 +1,16 @@
+{
+  "steamId": "864070919",
+  "title": "Parkour-Map #3 : Into the Dark!",
+  "author": "Dreale",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=864070919",
+  "size": 45399049,
+  "files": [
+    {
+      "name": "Dark2.udk",
+      "size": 45399049,
+      "sha256": "c43ba62b1a2d533654d97efe90fab24f2cbd49e989e85d8f2474289ac14024aa",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/864070919/Dark2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

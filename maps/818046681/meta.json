@@ -1,0 +1,16 @@
+{
+  "steamId": "818046681",
+  "title": "[MultiPlayer] MayanPitz v0.1",
+  "author": "NoodleMixingSounds",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=818046681",
+  "size": 51209762,
+  "files": [
+    {
+      "name": "mayan.udk",
+      "size": 51209762,
+      "sha256": "91976959cfb5ab336d6630092e3e49e008c5d7ebb67886d12d591790e008ea55",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/818046681/mayan.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

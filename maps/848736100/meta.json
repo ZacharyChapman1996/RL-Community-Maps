@@ -1,0 +1,16 @@
+{
+  "steamId": "848736100",
+  "title": "DanceStudio",
+  "author": "Skrat",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=848736100",
+  "size": 29774955,
+  "files": [
+    {
+      "name": "DanceStudioLevel.udk",
+      "size": 29774955,
+      "sha256": "cf3570404745d738d8854e5c51e191485b7ca3cb8301a4fc362d7f220954ae82",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/848736100/DanceStudioLevel.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

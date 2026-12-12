@@ -1,0 +1,16 @@
+{
+  "steamId": "828803580",
+  "title": "Obstacle Course #2 v1.1",
+  "author": "French Fries",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=828803580",
+  "size": 61195875,
+  "files": [
+    {
+      "name": "ObstacleChallenge2.udk",
+      "size": 61195875,
+      "sha256": "0472652fe1f03713484f8303716eeb7bdea47474345cac93b3047600340bf9cd",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/828803580/ObstacleChallenge2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "815783552",
+  "title": "Jet Car Stunts | Rocket League Edition",
+  "author": "LiveDimensions",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=815783552",
+  "size": 14471163,
+  "files": [
+    {
+      "name": "JetCarStuntsRL.udk",
+      "size": 14471163,
+      "sha256": "964e48887783282efc057d485423e8e3f6fd830763d0ce1ec52fd0a6091f1d24",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/815783552/JetCarStuntsRL.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

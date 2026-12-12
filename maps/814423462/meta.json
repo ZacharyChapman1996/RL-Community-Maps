@@ -1,0 +1,16 @@
+{
+  "steamId": "814423462",
+  "title": "Desert Park",
+  "author": "Miko",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=814423462",
+  "size": 6355541,
+  "files": [
+    {
+      "name": "DesertPark.udk",
+      "size": 6355541,
+      "sha256": "28677e5c39c99a2c08d329b1a57e456c8b5f370230b920d707661cf50541f6b2",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/814423462/DesertPark.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

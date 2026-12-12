@@ -1,0 +1,16 @@
+{
+  "steamId": "926490096",
+  "title": "Volleyball Map (Not working now)",
+  "author": "Forionis",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=926490096",
+  "size": 1377816,
+  "files": [
+    {
+      "name": "test_Volleyball.udk",
+      "size": 1377816,
+      "sha256": "f464455e2cee49adc2c0969dc7201f6ac67b83af42c283a81fb504a712864a80",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/926490096/test_Volleyball.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

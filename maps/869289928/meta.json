@@ -1,0 +1,16 @@
+{
+  "steamId": "869289928",
+  "title": "Test",
+  "author": "2B_Toby",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=869289928",
+  "size": 14014410,
+  "files": [
+    {
+      "name": "Park_P.udk",
+      "size": 14014410,
+      "sha256": "6a210027cf801cf741d378d1886f61b26a2454e00f18d3fd4e915cd16ff6bb5f",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/869289928/Park_P.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

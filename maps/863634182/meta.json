@@ -1,0 +1,16 @@
+{
+  "steamId": "863634182",
+  "title": "Starbase ARC In Training!",
+  "author": "Jeremy",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=863634182",
+  "size": 25398,
+  "files": [
+    {
+      "name": "ARCInTraining.udk",
+      "size": 25398,
+      "sha256": "72566ff33ce2f7729c1afcb42c92593f952b4175184d112c88ed5368b1702c15",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/863634182/ARCInTraining.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

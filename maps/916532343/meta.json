@@ -1,0 +1,16 @@
+{
+  "steamId": "916532343",
+  "title": "[2-8 Players] Beach Volley",
+  "author": "Derzo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=916532343",
+  "size": 64548650,
+  "files": [
+    {
+      "name": "BeachVolley.udk",
+      "size": 64548650,
+      "sha256": "2c0130a27e515d91bfd870a4d68afe9682e97f4f6bf9e963fd41659f65da6aa5",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/916532343/BeachVolley.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

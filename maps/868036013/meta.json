@@ -1,0 +1,16 @@
+{
+  "steamId": "868036013",
+  "title": "GCTesting",
+  "author": "Giarc007",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=868036013",
+  "size": 18983047,
+  "files": [
+    {
+      "name": "RL_Test9.udk",
+      "size": 18983047,
+      "sha256": "f11a42324453dceadaedd2686ec39be03bfa3392475fa900c298e376773789c9",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/868036013/RL_Test9.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

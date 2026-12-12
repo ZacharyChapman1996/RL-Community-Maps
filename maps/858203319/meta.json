@@ -1,0 +1,16 @@
+{
+  "steamId": "858203319",
+  "title": "The Game of Throne",
+  "author": "Baoulettes",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=858203319",
+  "size": 54768787,
+  "files": [
+    {
+      "name": "rl_toilets.udk",
+      "size": 54768787,
+      "sha256": "a81469d60bdca93c8360cf1dfe83ed8eafe2e7c72a3d1b9b0853da5be3ad2aae",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/858203319/rl_toilets.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "821751580",
+  "title": "Parkour-Map",
+  "author": "Dreale",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=821751580",
+  "size": 55407492,
+  "files": [
+    {
+      "name": "Lobby_parcour_v1.udk",
+      "size": 55407492,
+      "sha256": "af99fd8dff1ca789efa25225d2c7f3706ee9d1f66f8c69730f8fc69858684605",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/821751580/Lobby_parcour_v1.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

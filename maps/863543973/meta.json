@@ -1,0 +1,16 @@
+{
+  "steamId": "863543973",
+  "title": "Rocket League Village - By CoCo",
+  "author": "CoCo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=863543973",
+  "size": 32228256,
+  "files": [
+    {
+      "name": "rocket_league_village.udk",
+      "size": 32228256,
+      "sha256": "d009bab1d572ff0237c6c4dea6a2e6679d26fd7c111daa0b7a697deae86d47c5",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/863543973/rocket_league_village.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

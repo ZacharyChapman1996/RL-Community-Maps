@@ -1,0 +1,16 @@
+{
+  "steamId": "817879031",
+  "title": "Stadium (SARPBC)",
+  "author": "Jeremy",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=817879031",
+  "size": 5322879,
+  "files": [
+    {
+      "name": "stadiumsarpbc.udk",
+      "size": 5322879,
+      "sha256": "60b9aa7ade16e2140cd6a337eaac73f04e19cdfafdcece357b2f2eee2e8ddbae",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/817879031/stadiumsarpbc.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

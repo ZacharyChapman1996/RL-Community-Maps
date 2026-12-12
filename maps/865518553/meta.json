@@ -1,0 +1,16 @@
+{
+  "steamId": "865518553",
+  "title": "RaiseTheRoof v2",
+  "author": "Mr. Swaggles",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=865518553",
+  "size": 14268779,
+  "files": [
+    {
+      "name": "RaiseTheRoof_v2.udk",
+      "size": 14268779,
+      "sha256": "3667563be8dbd1215427306a731d7a14b72d8be9da5456d057e281d60fbb07d0",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/865518553/RaiseTheRoof_v2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "823070494",
+  "title": "Get the Cheese!",
+  "author": "Dreale",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=823070494",
+  "size": 3797145,
+  "files": [
+    {
+      "name": "Cheese.udk",
+      "size": 3797145,
+      "sha256": "324ab178f8695a0a0eaecb78be7cd5f56437f084fe3e178441a4d09ccf877d4c",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/823070494/Cheese.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

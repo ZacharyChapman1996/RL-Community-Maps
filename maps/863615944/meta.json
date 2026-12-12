@@ -1,0 +1,16 @@
+{
+  "steamId": "863615944",
+  "title": "NeoTokyo In Training!",
+  "author": "Jeremy",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=863615944",
+  "size": 25403,
+  "files": [
+    {
+      "name": "NeoInTraining.udk",
+      "size": 25403,
+      "sha256": "e1831c523e18a246305042cdc38397fa7901f020636b60053b94f8025e0fe753",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/863615944/NeoInTraining.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}
