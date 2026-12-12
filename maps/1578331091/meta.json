@@ -1,0 +1,16 @@
+{
+  "steamId": "1578331091",
+  "title": "Speed Jump: Trials 1",
+  "author": "dmc",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1578331091",
+  "size": 57005734,
+  "files": [
+    {
+      "name": "sjt1.udk",
+      "size": 57005734,
+      "sha256": "6996033de2cdb4bb4e9e90490e2ec463c761d86f92a0c1bca0987ea2f91e36d7",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1578331091/sjt1.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

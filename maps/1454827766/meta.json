@@ -1,0 +1,16 @@
+{
+  "steamId": "1454827766",
+  "title": "Speed Jump: Rings 2 - By dmc",
+  "author": "dmc",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1454827766",
+  "size": 38215439,
+  "files": [
+    {
+      "name": "rings2.udk",
+      "size": 38215439,
+      "sha256": "9ae0a3dddd5a1488b5b16337fb3e1a94507b2b26e962811db55436667c2db7aa",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1454827766/rings2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

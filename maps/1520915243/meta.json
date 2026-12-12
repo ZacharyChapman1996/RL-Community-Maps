@@ -1,0 +1,16 @@
+{
+  "steamId": "1520915243",
+  "title": "Larger map",
+  "author": "Salade",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1520915243",
+  "size": 3487221,
+  "files": [
+    {
+      "name": "normalx15.udk",
+      "size": 3487221,
+      "sha256": "126301be33264f76bced36c88784024e42d99fc04a60a3be090150381a1cde1b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1520915243/normalx15.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

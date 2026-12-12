@@ -1,0 +1,16 @@
+{
+  "steamId": "1646208948",
+  "title": "Lethamyr's Pinball Table",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1646208948",
+  "size": 44475979,
+  "files": [
+    {
+      "name": "Pinball3.udk",
+      "size": 44475979,
+      "sha256": "73c57a534f36e514fc9ba4998fc99928d13f974710706fc8adb515aac8ea201a",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1646208948/Pinball3.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

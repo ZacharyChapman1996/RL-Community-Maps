@@ -1,0 +1,16 @@
+{
+  "steamId": "1654631531",
+  "title": "Lethamyr's Beer Pong!",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1654631531",
+  "size": 14943982,
+  "files": [
+    {
+      "name": "BeerPong.udk",
+      "size": 14943982,
+      "sha256": "b6dc798fa19348495e9c05f52f13524a73292c776fd073a8206d03f24c978dcf",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1654631531/BeerPong.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1576137650",
+  "title": "Air Dribble Challenge",
+  "author": "gidek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1576137650",
+  "size": 966679,
+  "files": [
+    {
+      "name": "AirDribble_Challenge.udk",
+      "size": 966679,
+      "sha256": "763aff0902fca5894b46b82e1cbd49ed65f0e29f2b4dfce621dea4627d983166",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1576137650/AirDribble_Challenge.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1429288182",
+  "title": "Speed Jump 2 - By dmc",
+  "author": "dmc",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1429288182",
+  "size": 76158200,
+  "files": [
+    {
+      "name": "sj2.udk",
+      "size": 76158200,
+      "sha256": "39f1e541d17a7297d127935af9156230268d201ff0e222bf88dbb3cb73e73c2b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1429288182/sj2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

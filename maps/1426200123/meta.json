@@ -1,0 +1,16 @@
+{
+  "steamId": "1426200123",
+  "title": "large flatmap",
+  "author": "WarmLuke",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1426200123",
+  "size": 3487221,
+  "files": [
+    {
+      "name": "Park_P.udk",
+      "size": 3487221,
+      "sha256": "126301be33264f76bced36c88784024e42d99fc04a60a3be090150381a1cde1b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1426200123/Park_P.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

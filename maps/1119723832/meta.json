@@ -1,0 +1,16 @@
+{
+  "steamId": "1119723832",
+  "title": "Labyrinth ways",
+  "author": "Hurricane",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1119723832",
+  "size": 1148349,
+  "files": [
+    {
+      "name": "SpawnTemplate.udk",
+      "size": 1148349,
+      "sha256": "4d99b9a090580b4196720aed9ef8f8799e3c1ca5885e284d94b02f5c8c068782",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1119723832/SpawnTemplate.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

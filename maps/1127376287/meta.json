@@ -1,0 +1,16 @@
+{
+  "steamId": "1127376287",
+  "title": "Bouncy Castle Standalone v1.1.2",
+  "author": "BatDuck",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1127376287",
+  "size": 18009699,
+  "files": [
+    {
+      "name": "bouncycastle.udk",
+      "size": 18009699,
+      "sha256": "67f0172fc2efe00ed3e1a2332c38310ef1335f7be23e8e128d621f7a8914e7c7",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1127376287/bouncycastle.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

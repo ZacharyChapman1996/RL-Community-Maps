@@ -1,0 +1,16 @@
+{
+  "steamId": "1542921391",
+  "title": "Yoshi Circuit - MKRL",
+  "author": "thanrek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1542921391",
+  "size": 192827348,
+  "files": [
+    {
+      "name": "Yoshi Circuit.udk",
+      "size": 192827348,
+      "sha256": "70d683917b3c9bd00d26f1ecfd0ee62d1f6515ce4284ef56a41da09ce052373a",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1542921391_Yoshi_Circuit.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

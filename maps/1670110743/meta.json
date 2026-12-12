@@ -1,0 +1,16 @@
+{
+  "steamId": "1670110743",
+  "title": "Lethamyr's Ping Pong Table!",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1670110743",
+  "size": 18201870,
+  "files": [
+    {
+      "name": "PingPong.udk",
+      "size": 18201870,
+      "sha256": "adec04ef9c4c538ca7509f43fc11681b7239a3e2b889cb36fbe0d8fc8a6c1f19",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1670110743/PingPong.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

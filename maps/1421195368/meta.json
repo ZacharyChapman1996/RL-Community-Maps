@@ -1,0 +1,16 @@
+{
+  "steamId": "1421195368",
+  "title": "Speed Jump: Boost - By dmc",
+  "author": "dmc",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1421195368",
+  "size": 148339748,
+  "files": [
+    {
+      "name": "sjb.udk",
+      "size": 148339748,
+      "sha256": "b8476c047e135853fc27eac564b65b86e4d1500533997c0fce6e5d2b307bec8e",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1421195368_sjb.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

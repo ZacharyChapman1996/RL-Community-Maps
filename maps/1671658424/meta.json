@@ -1,0 +1,16 @@
+{
+  "steamId": "1671658424",
+  "title": "Speed Jump: Rings 3 - By dmc",
+  "author": "dmc",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1671658424",
+  "size": 72540965,
+  "files": [
+    {
+      "name": "r3.udk",
+      "size": 72540965,
+      "sha256": "ce1166d129a62e8281cc29879e5c7264a5e0be3ca05a46035e211857b2eb19c8",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1671658424/r3.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1197248434",
+  "title": "Mech Arena: Zombie Survival",
+  "author": "BatDuck",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1197248434",
+  "size": 47625149,
+  "files": [
+    {
+      "name": "MechArena.udk",
+      "size": 47625149,
+      "sha256": "b1aebcad2422e6684c2b8e28326850b6dc5edca949b7809e4f619eb6c1bc585e",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1197248434/MechArena.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

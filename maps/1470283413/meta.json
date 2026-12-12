@@ -1,0 +1,37 @@
+{
+  "steamId": "1470283413",
+  "title": "Steam Workshop",
+  "author": "Gagael23",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1470283413",
+  "size": 84293269,
+  "files": [
+    {
+      "name": "BoosterRooster.udk",
+      "size": 53111485,
+      "sha256": "aa77cb2cf8126642ff16b401949816d350ad7a1fad1e9dbcd079670473d01ffa",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1470283413/BoosterRooster.udk",
+      "hostedIn": "repo"
+    },
+    {
+      "name": "Halfpipe.udk",
+      "size": 9595974,
+      "sha256": "7558796a70c6efd1ebca52f042b7b6bda1d2c77add7feb8df2f9c2214668c5a8",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1470283413/Halfpipe.udk",
+      "hostedIn": "repo"
+    },
+    {
+      "name": "Dribbling.udk",
+      "size": 11113480,
+      "sha256": "1d858e5b70fce20d47e7c267182fac8fcb2b178d0c5b5265e6d52c14ccc788d3",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1470283413/Dribbling.udk",
+      "hostedIn": "repo"
+    },
+    {
+      "name": "DribblingChallenge2.udk",
+      "size": 10472330,
+      "sha256": "89a32e9941654adbe42bc7061dce02517d26f9372be03697b524edadb2b7f0dd",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1470283413/DribblingChallenge2.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1287922725",
+  "title": "[MP] RL Racing Royale - Alpha2.2",
+  "author": "Karl-Heinz Schneider",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1287922725",
+  "size": 18190189,
+  "files": [
+    {
+      "name": "RLRacingRoyale.udk",
+      "size": 18190189,
+      "sha256": "6fb31863a1252f9e834ac4af33d418372d3a9352e2db1e916fb584dd86dc063b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1287922725/RLRacingRoyale.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

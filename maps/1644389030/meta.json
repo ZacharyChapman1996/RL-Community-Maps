@@ -1,0 +1,16 @@
+{
+  "steamId": "1644389030",
+  "title": "Dojo Grounds",
+  "author": "thanrek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1644389030",
+  "size": 258608922,
+  "files": [
+    {
+      "name": "Dojo.udk",
+      "size": 258608922,
+      "sha256": "9125adac6a5f2e73600e8dd353c5d6bb836b9642d6d27aab2acac0cea777c3b9",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1644389030_Dojo.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

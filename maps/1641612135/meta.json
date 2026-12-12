@@ -1,0 +1,16 @@
+{
+  "steamId": "1641612135",
+  "title": "Mean Puss Skatepark",
+  "author": "dmc",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1641612135",
+  "size": 89727132,
+  "files": [
+    {
+      "name": "sp.udk",
+      "size": 89727132,
+      "sha256": "b423f77ab4aad4426546748e010954f26bca735f218fb4328310cbecaee01f98",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1641612135/sp.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

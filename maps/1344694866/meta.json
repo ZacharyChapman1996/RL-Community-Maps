@@ -1,0 +1,16 @@
+{
+  "steamId": "1344694866",
+  "title": "[SP] rc_Lake - Racing",
+  "author": "Karl-Heinz Schneider",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1344694866",
+  "size": 154270576,
+  "files": [
+    {
+      "name": "RR_rc_Lake.udk",
+      "size": 154270576,
+      "sha256": "8dac73ff0077b823b038dfc16493828669a73f8d7bf140c3bb6206f578b44178",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1344694866_RR_rc_Lake.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

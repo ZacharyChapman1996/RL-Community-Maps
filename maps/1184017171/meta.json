@@ -1,0 +1,16 @@
+{
+  "steamId": "1184017171",
+  "title": "Map Template",
+  "author": "Stan bro ek",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1184017171",
+  "size": 2961685,
+  "files": [
+    {
+      "name": "MapContestTemplate.udk",
+      "size": 2961685,
+      "sha256": "f2e1581b3acfb9bdd05d53b1e374a29f7b013dd6b21b0ec22f13414963fcb2b3",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1184017171/MapContestTemplate.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1212847139",
+  "title": "Aerial Map",
+  "author": "Frus",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1212847139",
+  "size": 2728822,
+  "files": [
+    {
+      "name": "AerialMap.udk",
+      "size": 2728822,
+      "sha256": "aa8e667713e9e6748dbb8f75599a0e66832344b91f078f3273949105d7c2760f",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1212847139/AerialMap.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

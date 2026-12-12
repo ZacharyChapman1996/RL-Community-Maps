@@ -1,0 +1,16 @@
+{
+  "steamId": "1675020083",
+  "title": "Lethamyr's Pool Table (must replace Underpass)",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1675020083",
+  "size": 85082479,
+  "files": [
+    {
+      "name": "PoolTable5.udk",
+      "size": 85082479,
+      "sha256": "617c8045e226665d196a4dabd616f94f928cc6d1d53d12c34818600933cc030b",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1675020083/PoolTable5.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "steamId": "1246337892",
+  "title": "Green Screen Map (video editing tool)",
+  "author": "CoCo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1246337892",
+  "size": 743976,
+  "files": [
+    {
+      "name": "greenscreen_p.udk",
+      "size": 743976,
+      "sha256": "62fb14c12afc4a316dda2fbc8c1a81bacb6277be85cfebecfeab0390e8a2263c",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1246337892/greenscreen_p.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

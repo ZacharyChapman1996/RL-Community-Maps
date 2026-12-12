@@ -1,0 +1,16 @@
+{
+  "steamId": "1662983295",
+  "title": "Lethamyr's Prop Hunt!",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1662983295",
+  "size": 187655238,
+  "files": [
+    {
+      "name": "PropHunt1.udk",
+      "size": 187655238,
+      "sha256": "b1ec928093e67e2ef3d2be25cbdea32dd0c3100ee84e3ec7230710e87a6fc33e",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1662983295_PropHunt1.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

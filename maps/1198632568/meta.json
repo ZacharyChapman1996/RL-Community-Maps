@@ -1,0 +1,16 @@
+{
+  "steamId": "1198632568",
+  "title": "Half Pipe",
+  "author": ".Pastey",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1198632568",
+  "size": 9575012,
+  "files": [
+    {
+      "name": "Halfpipe.udk",
+      "size": 9575012,
+      "sha256": "a821badd55c898e498bc59ca144a21ef74e3b5aeb03f43037705086ff2e2dbf4",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1198632568/Halfpipe.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

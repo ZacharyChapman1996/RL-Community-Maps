@@ -1,0 +1,16 @@
+{
+  "steamId": "1386090040",
+  "title": "Rocket Park by Raxacory [Final]",
+  "author": "Rax",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1386090040",
+  "size": 147377074,
+  "files": [
+    {
+      "name": "level2.udk",
+      "size": 147377074,
+      "sha256": "09b613293f21bd56bf08a1538362ec7c67c1ace8d9733edc7d16c972246213be",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1386090040_level2.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

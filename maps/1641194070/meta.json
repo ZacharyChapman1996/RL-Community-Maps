@@ -1,0 +1,16 @@
+{
+  "steamId": "1641194070",
+  "title": "Lethamyr's Giant Foosball Table",
+  "author": "Leth",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1641194070",
+  "size": 32023174,
+  "files": [
+    {
+      "name": "Foosball.udk",
+      "size": 32023174,
+      "sha256": "ce2c6be03dc6080cdfa4d342bda469abd471da0efec77ecbbde62b4b924589d2",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1641194070/Foosball.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

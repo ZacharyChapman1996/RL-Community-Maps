@@ -1,0 +1,16 @@
+{
+  "steamId": "1121502881",
+  "title": "QuadGoal",
+  "author": "Derzo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1121502881",
+  "size": 11945860,
+  "files": [
+    {
+      "name": "Quadgoal.udk",
+      "size": 11945860,
+      "sha256": "b7cf75047d2fce29b604d9d47d7f1716c68e8175e67149d77b942ccba62501ff",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1121502881/Quadgoal.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}

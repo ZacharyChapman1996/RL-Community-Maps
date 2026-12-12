@@ -1,0 +1,16 @@
+{
+  "steamId": "1198198634",
+  "title": "Kings of the Hills v1.1",
+  "author": "CoCo",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1198198634",
+  "size": 201211806,
+  "files": [
+    {
+      "name": "KingsOfTheHills.udk",
+      "size": 201211806,
+      "sha256": "090fb3007e9fdf71c04694522ad18e0d7fa5d3ef76a343e7ad9222ffb6751eb2",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1198198634_KingsOfTheHills.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

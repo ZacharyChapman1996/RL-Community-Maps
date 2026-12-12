@@ -1,0 +1,16 @@
+{
+  "steamId": "1633266841",
+  "title": "Quidditch Field V5",
+  "author": "renaiku",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1633266841",
+  "size": 121703061,
+  "files": [
+    {
+      "name": "Broomstick.udk",
+      "size": 121703061,
+      "sha256": "e9a3a966a58fb2577df76a25df6ebb5871eb7f0a7a4d402ca8b0849f4498ce55",
+      "rawUrl": "https://github.com/ZacharyChapman1996/RL-Community-Maps/releases/download/maps-large/1633266841_Broomstick.udk",
+      "hostedIn": "release"
+    }
+  ]
+}

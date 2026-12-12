@@ -1,0 +1,16 @@
+{
+  "steamId": "1372927879",
+  "title": "Skate Park",
+  "author": "Moist Camel",
+  "originUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=1372927879",
+  "size": 41673538,
+  "files": [
+    {
+      "name": "SkateParkFinalv1Dot3.udk",
+      "size": 41673538,
+      "sha256": "41cc531306ead0a6d685e1753f25adbee307eaed09da6a189a611ffbf0f1898a",
+      "rawUrl": "https://raw.githubusercontent.com/ZacharyChapman1996/RL-Community-Maps/main/maps/1372927879/SkateParkFinalv1Dot3.udk",
+      "hostedIn": "repo"
+    }
+  ]
+}
